@@ -1,0 +1,2 @@
+# Exclude large APK file (exceeds GitHub's 100MB limit)
+atak.apk
